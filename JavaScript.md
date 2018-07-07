@@ -1,3 +1,7 @@
+### 基础 
+
+1. [JavaScript中,{}+{}等于多少?](http://www.cnblogs.com/ziyunfei/archive/2012/09/15/2685885.html)
+
 ### 书籍 
 
 1. [es6—阮一峰](http://es6.ruanyifeng.com/)
