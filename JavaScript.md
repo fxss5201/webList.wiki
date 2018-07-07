@@ -3,6 +3,7 @@
 1. [JavaScript中,{}+{}等于多少?](http://www.cnblogs.com/ziyunfei/archive/2012/09/15/2685885.html)
 2. [parseInt](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/parseInt)
 3. [parseFloat](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/parseFloat)
+4. [JavaScript字符串转数字的5种方法及其陷阱](https://blog.fundebug.com/2018/07/07/string-to-number/)
 
 ### 书籍 
 
