@@ -16,7 +16,7 @@
 1. [underscorejs中文文档](http://www.css88.com/doc/underscore/)
 2. [typescript中文文档](http://www.css88.com/doc/typescript/)
 3. [webpack3中文文档](http://www.css88.com/doc/webpack/)
-4.  [Flutter中文网](https://flutterchina.club/)
+4. [Flutter中文网](https://flutterchina.club/)
 
 ### 算法与数据结构 
 
@@ -41,6 +41,7 @@
 1. [阿里矢量图标库](http://www.iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code)
    1. [symbol](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/symbol)
    2. [use](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/use)
+   3. [SVG Sprite 入门（SVG图标解决方案）](https://segmentfault.com/a/1190000005021285)
 
 ### for of与for in 
 
