@@ -37,6 +37,11 @@
 3. [canvas速查表](http://canvas.migong.org/html5-canvas)
 4. [canvas转为图片的时候toDataURL的跨域问题](https://www.cnblogs.com/tianma3798/p/5920106.html)
 
+### SVG 
+1. [阿里矢量图标库](http://www.iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code)
+   1. [symbol](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/symbol)
+   2. [use](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/use)
+
 ### for of与for in 
 
 1. [for of 与 for in的区别](https://www.cnblogs.com/dupd/archive/2016/09/22/5895474.html)
