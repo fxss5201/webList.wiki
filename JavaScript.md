@@ -6,6 +6,7 @@
    1. [parseInt](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/parseInt)
    2. [parseFloat](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/parseFloat)
    3. [JavaScript字符串转数字的5种方法及其陷阱](https://blog.fundebug.com/2018/07/07/string-to-number/)
+   4. [JavaScript 浮点数运算的精度问题](http://www.css88.com/archives/7340)
 
 ### 书籍 
 
