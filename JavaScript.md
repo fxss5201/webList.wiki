@@ -12,6 +12,7 @@
 ### 书籍 
 
 1. [es6—阮一峰](http://es6.ruanyifeng.com/)
+   1. [JavaScript 教程阮一峰](https://wangdoc.com/javascript/)
 2. [面向对象的JavaScript编程：原理与实践](https://github.com/haitaoxin/jsoo)
 3. [React 技术栈系列教程](http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html)
 
