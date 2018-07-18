@@ -1,3 +1,6 @@
 * [A-Frame](https://github.com/aframevr)
    * [A-Frame.js 学习&文档翻译（一）实体](https://segmentfault.com/a/1190000009240281)
    * [A-Frame文档](https://aframe.io/docs/0.8.0/introduction/vr-headsets-and-webvr-browsers.html)
+
+* [three.js](https://threejs.org/)
+   * [three.js中文文档](http://techbrood.com/threejs/docs/)
