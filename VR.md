@@ -6,3 +6,6 @@
 
 * [three.js](https://threejs.org/)
    * [three.js中文文档](http://techbrood.com/threejs/docs/)
+
+* 全景看图
+   * [Pannellum](https://pannellum.org/)
