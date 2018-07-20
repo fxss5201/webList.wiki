@@ -11,3 +11,4 @@
 
 * 全景看图
    * [Pannellum](https://pannellum.org/)
+      * [全景组件Pannellum解析与实践](https://www.jianshu.com/p/fdbcb551d75b)
