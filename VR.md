@@ -5,7 +5,8 @@
 * [A-Frame](https://github.com/aframevr)
    * [A-Frame.js 学习&文档翻译（一）实体](https://segmentfault.com/a/1190000009240281)
    * [A-Frame文档](https://aframe.io/docs/0.8.0/introduction/vr-headsets-and-webvr-browsers.html)
-   * [aframe官网例子](https://aframe.io/aframe-registry/)
+   * [A-Frame官网例子](https://aframe.io/aframe-registry/)
+   * [A-Frame中文社区](https://discourse.mozilla.org/)
    * 例子：
       * [使用A-Frame打造WebVR版《我的世界》](https://www.cnblogs.com/ikcamp/p/7560027.html)
 
