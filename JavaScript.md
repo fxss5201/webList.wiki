@@ -12,26 +12,8 @@
    * [触摸事件例子](https://developer.mozilla.org/zh-CN/docs/Web/API/Touch_events)
    * [触摸事件例子效果](https://developer.mozilla.org/samples/domref/touchevents.html)
 *  for of 与 for in
-*   [for of 与 for in的区别](https://www.cnblogs.com/dupd/archive/2016/09/22/5895474.html)
-*   [深入浅出ES6（二）：迭代器和for-of循环](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)
-
-### 书籍 
-
-* [es6—阮一峰](http://es6.ruanyifeng.com/)
-   * [JavaScript 教程阮一峰](https://wangdoc.com/javascript/)
-* [面向对象的JavaScript编程：原理与实践](https://github.com/haitaoxin/jsoo)
-* [React 技术栈系列教程](http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html)
-
-### js库
-
-* [underscorejs中文文档](http://www.css88.com/doc/underscore/)
-* [typescript中文文档](http://www.css88.com/doc/typescript/)
-* [webpack3中文文档](http://www.css88.com/doc/webpack/)
-* [Flutter中文网](https://flutterchina.club/)
-
-### 算法与数据结构 
-
-* <https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md> 
+   * [for of 与 for in的区别](https://www.cnblogs.com/dupd/archive/2016/09/22/5895474.html)
+   * [深入浅出ES6（二）：迭代器和for-of循环](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)
 
 ### 复制粘贴 
 
@@ -54,21 +36,11 @@
    * [use](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/use)
    * [SVG Sprite 入门（SVG图标解决方案）](https://segmentfault.com/a/1190000005021285)
 
-### 逻辑图 
-
-* 序列图：<https://bramp.github.io/js-sequence-diagrams/>
-* 流程图：<https://github.com/adrai/flowchart.js>
-
 ### 移动端手势库 
 
 * HammerJS 
    * [HammerJS](http://hammerjs.github.io/)
    * [HammerJS中文API](https://www.cnblogs.com/vajoy/p/4011723.html)
-
-### API文档快速生成： 
-
-* <https://blog.csdn.net/qq_24745557/article/details/80346365>
-* <http://apidocjs.com/>
 
 ### 项目中的解决方案 
 
@@ -78,3 +50,33 @@
    * <http://www.fxss5201.cn/project/jsProject/scrollIntoView/>
 * [如何不使用loop循环，创建一个长度为100的数组，并且每个元素的值等于它的下标？](https://www.zhihu.com/question/41493194)
 * [RGB，HEX，HSL以及关键字颜色相互转换方法](https://www.zhangxinxu.com/php/microCodeDetail.php?id=12)
+* [debounce与throttle区别](https://blog.csdn.net/ligang2585116/article/details/75003436)
+
+
+### 书籍 
+
+* [es6—阮一峰](http://es6.ruanyifeng.com/)
+   * [JavaScript 教程阮一峰](https://wangdoc.com/javascript/)
+* [面向对象的JavaScript编程：原理与实践](https://github.com/haitaoxin/jsoo)
+* [React 技术栈系列教程](http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html)
+
+### js库
+
+* [underscorejs中文文档](http://www.css88.com/doc/underscore/)
+* [typescript中文文档](http://www.css88.com/doc/typescript/)
+* [webpack3中文文档](http://www.css88.com/doc/webpack/)
+* [Flutter中文网](https://flutterchina.club/)
+
+### 算法与数据结构 
+
+* <https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md> 
+
+### 逻辑图 
+
+* 序列图：<https://bramp.github.io/js-sequence-diagrams/>
+* 流程图：<https://github.com/adrai/flowchart.js>
+
+### API文档快速生成： 
+
+* <https://blog.csdn.net/qq_24745557/article/details/80346365>
+* <http://apidocjs.com/>
