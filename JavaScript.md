@@ -15,9 +15,17 @@
    * [for of 与 for in的区别](https://www.cnblogs.com/dupd/archive/2016/09/22/5895474.html)
    * [深入浅出ES6（二）：迭代器和for-of循环](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)
 
-### 复制粘贴 
+### 项目中的解决方案 
 
-* <https://clipboardjs.com/> 
+* [通过微信分享打开页面的返回按钮的处理](http://www.zhangxinxu.com/wordpress/2017/02/js-page-url-document-referrer/)
+* [移动端滚动穿透问题完美解决方案](https://uedsky.com/2016-06/mobile-modal-scroll/)
+* [scrollIntoView 与 scrollIntoViewIfNeeded API 介绍](https://juejin.im/post/59d74afe5188257e8267b03f)
+   * <http://www.fxss5201.cn/project/jsProject/scrollIntoView/>
+* [如何不使用loop循环，创建一个长度为100的数组，并且每个元素的值等于它的下标？](https://www.zhihu.com/question/41493194)
+* [RGB，HEX，HSL以及关键字颜色相互转换方法](https://www.zhangxinxu.com/php/microCodeDetail.php?id=12)
+* [debounce与throttle区别](https://blog.csdn.net/ligang2585116/article/details/75003436)
+* 复制粘贴 
+   * <https://clipboardjs.com/> 
 
 ### date
 
@@ -41,17 +49,6 @@
 * HammerJS 
    * [HammerJS](http://hammerjs.github.io/)
    * [HammerJS中文API](https://www.cnblogs.com/vajoy/p/4011723.html)
-
-### 项目中的解决方案 
-
-* [通过微信分享打开页面的返回按钮的处理](http://www.zhangxinxu.com/wordpress/2017/02/js-page-url-document-referrer/)
-* [移动端滚动穿透问题完美解决方案](https://uedsky.com/2016-06/mobile-modal-scroll/)
-* [scrollIntoView 与 scrollIntoViewIfNeeded API 介绍](https://juejin.im/post/59d74afe5188257e8267b03f)
-   * <http://www.fxss5201.cn/project/jsProject/scrollIntoView/>
-* [如何不使用loop循环，创建一个长度为100的数组，并且每个元素的值等于它的下标？](https://www.zhihu.com/question/41493194)
-* [RGB，HEX，HSL以及关键字颜色相互转换方法](https://www.zhangxinxu.com/php/microCodeDetail.php?id=12)
-* [debounce与throttle区别](https://blog.csdn.net/ligang2585116/article/details/75003436)
-
 
 ### 书籍 
 
