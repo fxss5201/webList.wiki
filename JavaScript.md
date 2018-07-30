@@ -26,23 +26,18 @@
 * [debounce与throttle区别](https://blog.csdn.net/ligang2585116/article/details/75003436)
 * 复制粘贴 
    * <https://clipboardjs.com/> 
-
-### date
-
-* [js时间处理](http://www.fxss5201.cn/2018/05/13/%E6%97%B6%E9%97%B4%E5%A4%84%E7%90%86%E6%8F%92%E4%BB%B6momentjs/) 
-
-### canvas 
-
-* [canvas实现将方形图片更改为圆形](http://www.fxss5201.cn/2018/03/25/canvas%E5%AE%9E%E7%8E%B0%E5%B0%86%E6%96%B9%E5%BD%A2%E5%9B%BE%E7%89%87%E6%9B%B4%E6%94%B9%E4%B8%BA%E5%9C%86%E5%BD%A2/)
-* [canvasMDN教程](https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial)
-* [canvas速查表](http://canvas.migong.org/html5-canvas)
-* [canvas转为图片的时候toDataURL的跨域问题](https://www.cnblogs.com/tianma3798/p/5920106.html)
-
-### svg 
-* [阿里矢量图标库](http://www.iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code)
-   * [symbol](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/symbol)
-   * [use](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/use)
-   * [SVG Sprite 入门（SVG图标解决方案）](https://segmentfault.com/a/1190000005021285)
+* date
+   * [js时间处理](http://www.fxss5201.cn/2018/05/13/%E6%97%B6%E9%97%B4%E5%A4%84%E7%90%86%E6%8F%92%E4%BB%B6momentjs/) 
+* canvas 
+   * [canvas实现将方形图片更改为圆形](http://www.fxss5201.cn/2018/03/25/canvas%E5%AE%9E%E7%8E%B0%E5%B0%86%E6%96%B9%E5%BD%A2%E5%9B%BE%E7%89%87%E6%9B%B4%E6%94%B9%E4%B8%BA%E5%9C%86%E5%BD%A2/)
+   * [canvasMDN教程](https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial)
+   * [canvas速查表](http://canvas.migong.org/html5-canvas)
+   * [canvas转为图片的时候toDataURL的跨域问题](https://www.cnblogs.com/tianma3798/p/5920106.html)
+* svg 
+   * [阿里矢量图标库](http://www.iconfont.cn/help/detail?spm=a313x.7781069.1998910419.15&helptype=code)
+      * [symbol](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/symbol)
+      * [use](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/use)
+      * [SVG Sprite 入门（SVG图标解决方案）](https://segmentfault.com/a/1190000005021285)
 
 ### 移动端手势库 
 
