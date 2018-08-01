@@ -10,6 +10,8 @@
    * [A-Frame中文社区](https://discourse.mozilla.org/)
    * 例子：
       * [使用A-Frame打造WebVR版《我的世界》](https://www.cnblogs.com/ikcamp/p/7560027.html)
+      * <https://haydenlee.io/networked-aframe/>
+      * <https://ngokevin.github.io/kframe/>
 
 * [krpano](https://krpano.com/download/)
 
