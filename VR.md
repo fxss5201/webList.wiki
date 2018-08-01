@@ -12,6 +12,7 @@
       * [使用A-Frame打造WebVR版《我的世界》](https://www.cnblogs.com/ikcamp/p/7560027.html)
       * <https://haydenlee.io/networked-aframe/>
       * <https://ngokevin.github.io/kframe/>
+      * <https://rdub80.github.io/aframe-gui/examples/index.html>
 
 * [krpano](https://krpano.com/download/)
 
