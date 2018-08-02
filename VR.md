@@ -24,3 +24,6 @@
 * 全景看图
    * [Pannellum](https://pannellum.org/)
       * [全景组件Pannellum解析与实践](https://www.jianshu.com/p/fdbcb551d75b)
+
+* 3D
+   * [cannon.js用于Web的轻量级简单3D物理引擎](http://schteppe.github.io/cannon.js/)
