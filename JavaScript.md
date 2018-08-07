@@ -62,6 +62,7 @@
 ### 算法与数据结构 
 
 * <https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md> 
+* [前端也需要好好的精进自己的算法](https://segmentfault.com/a/1190000015849882?utm_source=weekly&utm_medium=email&utm_campaign=email_weekly)
 
 ### 逻辑图 
 
