@@ -38,7 +38,8 @@
       * [symbol](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/symbol)
       * [use](https://developer.mozilla.org/zh-CN/docs/Web/SVG/Element/use)
       * [SVG Sprite 入门（SVG图标解决方案）](https://segmentfault.com/a/1190000005021285)
-
+* 图片上传
+   * [图片上传](https://developer.mozilla.org/zh-CN/docs/Web/API/File/Using_files_from_web_applications)
 ### 移动端手势库 
 
 * HammerJS 
