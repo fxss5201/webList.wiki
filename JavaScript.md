@@ -14,6 +14,8 @@
 *  for of 与 for in
    * [for of 与 for in的区别](https://www.cnblogs.com/dupd/archive/2016/09/22/5895474.html)
    * [深入浅出ES6（二）：迭代器和for-of循环](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)
+* DOM
+   * [DOM系列：DOM树和遍历DOM](https://www.w3cplus.com/javascript/dom-tree-and-traversals.html)
 
 ### 项目中的解决方案 
 
