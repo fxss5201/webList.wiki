@@ -44,7 +44,7 @@
    * [图片上传](https://developer.mozilla.org/zh-CN/docs/Web/API/File/Using_files_from_web_applications)
 * 仿Excel
    * [用 JS 写一个同 Excel 表现的智能填充算法](https://mp.weixin.qq.com/s/B2lV87RWeqbhxq8ooXcs3w)
-
+   * [handsontable](https://handsontable.com/)
 
 ### 移动端手势库 
 
