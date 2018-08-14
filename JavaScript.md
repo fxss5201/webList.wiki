@@ -45,6 +45,7 @@
 * 仿Excel
    * [用 JS 写一个同 Excel 表现的智能填充算法](https://mp.weixin.qq.com/s/B2lV87RWeqbhxq8ooXcs3w)
    * [handsontable](https://handsontable.com/)
+   * [SheetJS js-xlsx](http://sheetjs.com/)
 
 ### 移动端手势库 
 
