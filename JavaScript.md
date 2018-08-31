@@ -42,6 +42,7 @@
       * [SVG Sprite 入门（SVG图标解决方案）](https://segmentfault.com/a/1190000005021285)
 * 图片上传
    * [图片上传](https://developer.mozilla.org/zh-CN/docs/Web/API/File/Using_files_from_web_applications)
+   * [IOS中html5上传图片方向问题解决方法](http://bbs.it-home.org/thread-55474-1-1.html)
 * 仿Excel
    * [用 JS 写一个同 Excel 表现的智能填充算法](https://mp.weixin.qq.com/s/B2lV87RWeqbhxq8ooXcs3w)
    * [handsontable](https://handsontable.com/)
