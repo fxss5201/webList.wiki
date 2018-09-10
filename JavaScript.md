@@ -20,6 +20,9 @@
 ### W3c
    * [w3c github](https://github.com/w3c/)
    * [uievents UI事件](https://w3c.github.io/uievents/)
+   * [WICG](https://github.com/WICG)
+      * [EventListenerOptions 被动事件监听器](https://github.com/WICG/EventListenerOptions/blob/gh-pages/explainer.md)
+         * [detect-it 检测是否支持被动事件监听器](https://github.com/rafrex/detect-it)
 
 
 ### 项目中的解决方案 
