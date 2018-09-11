@@ -16,6 +16,7 @@
    * [深入浅出ES6（二）：迭代器和for-of循环](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)
 * DOM
    * [DOM系列：DOM树和遍历DOM](https://www.w3cplus.com/javascript/dom-tree-and-traversals.html)
+* [Fetch API](https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API)
 
 ### W3c
    * [w3c github](https://github.com/w3c/)
