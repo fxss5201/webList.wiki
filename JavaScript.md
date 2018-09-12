@@ -59,6 +59,7 @@
    * [SheetJS js-xlsx](http://sheetjs.com/)
 * 二维码
    * [jQuery.qrcode](https://larsjung.de/jquery-qrcode/)
+* [RGB和HEX颜色互相转换](https://www.jianshu.com/p/520e3fccaf03)
 
 ### 移动端手势库 
 
