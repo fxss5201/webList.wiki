@@ -17,6 +17,7 @@
 * DOM
    * [DOM系列：DOM树和遍历DOM](https://www.w3cplus.com/javascript/dom-tree-and-traversals.html)
 * [Fetch API](https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API)
+* [eval 的一些不为人知道的用法](https://www.oschina.net/translate/global-eval-what-are-the-options)
 
 ### W3c
    * [w3c github](https://github.com/w3c/)
