@@ -19,7 +19,7 @@
 * [Fetch API](https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API)
 * [eval 的一些不为人知道的用法](https://www.oschina.net/translate/global-eval-what-are-the-options)
 * IndexedDB 
-* [浏览器数据库 IndexedDB 入门教程](http://www.ruanyifeng.com/blog/2018/07/indexeddb.html)
+   * [浏览器数据库 IndexedDB 入门教程](http://www.ruanyifeng.com/blog/2018/07/indexeddb.html)
 ### W3c
    * [w3c github](https://github.com/w3c/)
    * [uievents UI事件](https://w3c.github.io/uievents/)
