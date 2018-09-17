@@ -1,19 +1,22 @@
+### HTML5
+* [MDN文档](https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/HTML5)
+
 ### css选择器匹配代码 ###
 
-1. [sizzlejs（jquery库中使用的就是sizzlejs](<https://sizzlejs.com/> ) 
+* [sizzlejs（jquery库中使用的就是sizzlejs](<https://sizzlejs.com/> ) 
 
 ### audio/video 
 
-1. [音频频谱](<https://github.com/katspaugh/wavesurfer.js> ) 
-2. [音视频插件mediaelementjs](http://www.mediaelementjs.com/)
-3. [音视频插件mediaelementjs](http://www.mediaelementjs.com/)
-4. [视频插件videojs](http://videojs.com/)
-5. [HTML 音频/视频 DOM 参考手册](http://www.runoob.com/tags/ref-av-dom.html)
-6. [音乐3D播放](http://demo.lujingtao.com/3d/music)
+* [音频频谱](<https://github.com/katspaugh/wavesurfer.js> ) 
+* [音视频插件mediaelementjs](http://www.mediaelementjs.com/)
+* [音视频插件mediaelementjs](http://www.mediaelementjs.com/)
+* [视频插件videojs](http://videojs.com/)
+* [HTML 音频/视频 DOM 参考手册](http://www.runoob.com/tags/ref-av-dom.html)
+* [音乐3D播放](http://demo.lujingtao.com/3d/music)
 
 ### img
 
-1. [获取图片原始大小：NaturalWidth and NaturalHeight](https://www.w3ctech.com/topic/112) 
+* [获取图片原始大小：NaturalWidth and NaturalHeight](https://www.w3ctech.com/topic/112) 
 
 ### [Modernizr中文网](http://modernizr.cn/) 
 
