@@ -87,6 +87,7 @@
 
 * <https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md> 
 * [前端也需要好好的精进自己的算法](https://segmentfault.com/a/1190000015849882?utm_source=weekly&utm_medium=email&utm_campaign=email_weekly)
+* [js十大排序算法详解](https://www.cnblogs.com/liyongshuai/p/7197962.html)
 
 ### API文档快速生成： 
 
