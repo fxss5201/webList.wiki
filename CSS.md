@@ -7,7 +7,8 @@
 * [HTML 4的默认样式表](http://www.ayqy.net/doc/css2-1/sample.html)
 
 ### css3
-
+* flex
+   * [Solved by Flexbox](https://magic-akari.github.io/solved-by-flexbox/?tdsourcetag=s_pctim_aiomsg)
 * 颜色 
    * [currentColor](http://www.css88.com/book/css/values/color/currentColor.htm) 
 * css美化radio/checkbox/switch 
