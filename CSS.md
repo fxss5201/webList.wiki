@@ -6,7 +6,7 @@
 * [x5浏览器支持情况查询](http://x5.tencent.com/tbs/guide/caniuse/index.html)
 * [HTML 4的默认样式表](http://www.ayqy.net/doc/css2-1/sample.html)
 
-### css3
+### css
 * flex
    * [Solved by Flexbox](https://magic-akari.github.io/solved-by-flexbox/?tdsourcetag=s_pctim_aiomsg)
 * Grid
