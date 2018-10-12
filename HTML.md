@@ -1,5 +1,6 @@
 ### HTML5
 * [MDN文档](https://developer.mozilla.org/zh-CN/docs/Web/Guide/HTML/HTML5)
+* [IE10/11不支持条件性注释后的替代方法](http://www.webhek.com/post/conditional-comments-in-ie11-10.html)
 
 ### css选择器匹配代码 ###
 
