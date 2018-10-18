@@ -8,7 +8,7 @@
 
 ### css
 * flex
-   * [Solved by Flexbox](https://magic-akari.github.io/solved-by-flexbox/?tdsourcetag=s_pctim_aiomsg)
+   * [Solved by Flexbox](https://magic-akari.github.io/solved-by-flexbox/)
    * [css-tricks](https://css-tricks.com/guides/layout/)
 * Grid
    * [网格布局的基本概念](https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
