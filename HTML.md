@@ -15,6 +15,7 @@
 * [HTML 音频/视频 DOM 参考手册](http://www.runoob.com/tags/ref-av-dom.html)
 * [音乐3D播放](http://demo.lujingtao.com/3d/music)
 * [HTML5 Video Events and API检测工具](https://www.w3.org/2010/05/video/mediaevents.html)
+* [超级播放器——腾讯](https://cloud.tencent.com/document/product/881/20206)
 
 ### img
 
