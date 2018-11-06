@@ -3,6 +3,7 @@
 * [IE10/11不支持条件性注释后的替代方法](http://www.webhek.com/post/conditional-comments-in-ie11-10.html)
 * h5 与原生 app 交互的原理
    * [h5 与原生 app 交互的原理](https://mp.weixin.qq.com/s/oMTqMqZHAP3OSeysb1Efcg)
+   * [使用 h5 新特性，轻松监听任何 App 自带返回键](https://mp.weixin.qq.com/s/XqZqPDbbPjH5iyjxiV4pHg)
 
 ### css选择器匹配代码 ###
 
