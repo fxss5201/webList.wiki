@@ -7,6 +7,8 @@
 * [HTML 4的默认样式表](http://www.ayqy.net/doc/css2-1/sample.html)
 
 ### css
+* 多行文字截断
+   * [纯 CSS 实现多行文字截断](https://mp.weixin.qq.com/s/QT1oyc-AUIqx_tOb8J6n-A)
 * css选择器优先级问题
    * [关于css中选择器优先级的总结](https://blog.csdn.net/a1247529789/article/details/51453195)
    * [有趣：256个class选择器可以干掉1个id选择器](https://www.zhangxinxu.com/wordpress/2012/08/256-class-selector-beat-id-selector/)
