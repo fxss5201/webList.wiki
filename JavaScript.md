@@ -31,7 +31,7 @@
 
 
 ### 项目中的解决方案 
-
+* [thingjs 3D](http://www.thingjs.com/guide/?m=main)
 * [通过微信分享打开页面的返回按钮的处理](http://www.zhangxinxu.com/wordpress/2017/02/js-page-url-document-referrer/)
 * [移动端滚动穿透问题完美解决方案](https://uedsky.com/2016-06/mobile-modal-scroll/)
 * [scrollIntoView 与 scrollIntoViewIfNeeded API 介绍](https://juejin.im/post/59d74afe5188257e8267b03f)
