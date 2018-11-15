@@ -20,6 +20,7 @@
 * [音乐3D播放](http://demo.lujingtao.com/3d/music)
 * [HTML5 Video Events and API检测工具](https://www.w3.org/2010/05/video/mediaevents.html)
 * [TCPlayerLite——腾讯](https://cloud.tencent.com/document/product/881/20207)
+* [视频播放--踩坑小计](https://juejin.im/post/5b189712f265da6e235488c1)
 
 ### img
 
