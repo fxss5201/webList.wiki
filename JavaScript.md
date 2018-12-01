@@ -75,6 +75,7 @@
 
 * [es6—阮一峰](http://es6.ruanyifeng.com/)
    * [JavaScript 教程阮一峰](https://wangdoc.com/javascript/)
+* [《深入理解ES6》](https://github.com/hyy1115/ES6-learning)
 * [面向对象的JavaScript编程：原理与实践](https://github.com/haitaoxin/jsoo)
 * [React 技术栈系列教程](http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html)
 
