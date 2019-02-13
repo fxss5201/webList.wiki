@@ -3,6 +3,7 @@
 * 运算符
    * [JavaScript中,{}+{}等于多少?](http://www.cnblogs.com/ziyunfei/archive/2012/09/15/2685885.html)
 * Number
+   * [为什么(2.55).toFixed(1)等于2.5？](https://juejin.im/post/5a11a9fef265da43284073b4?tdsourcetag=s_pctim_aiomsg)
    * [parseInt](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/parseInt)
    * [parseFloat](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/parseFloat)
    * [JavaScript字符串转数字的5种方法及其陷阱](https://blog.fundebug.com/2018/07/07/string-to-number/)
