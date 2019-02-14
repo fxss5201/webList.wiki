@@ -23,6 +23,7 @@
    * [浏览器数据库 IndexedDB 入门教程](http://www.ruanyifeng.com/blog/2018/07/indexeddb.html)
 * JavaScript 中的对象拷贝
    * [JavaScript 中的对象拷贝](https://mp.weixin.qq.com/s/BZerGecZj8957t6DzsdaIA)
+
 ### W3c
    * [w3c github](https://github.com/w3c/)
    * [uievents UI事件](https://w3c.github.io/uievents/)
@@ -32,6 +33,7 @@
 
 
 ### 项目中的解决方案 
+* [函数去抖（debounce）和函数节流（throttle）](https://blog.csdn.net/duola8789/article/details/78871789)
 * [thingjs 3D](http://www.thingjs.com/guide/?m=main)
 * [通过微信分享打开页面的返回按钮的处理](http://www.zhangxinxu.com/wordpress/2017/02/js-page-url-document-referrer/)
 * [移动端滚动穿透问题完美解决方案](https://uedsky.com/2016-06/mobile-modal-scroll/)
