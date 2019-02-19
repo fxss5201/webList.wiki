@@ -7,6 +7,10 @@
 * [HTML 4的默认样式表](http://www.ayqy.net/doc/css2-1/sample.html)
 
 ### css
+* [animate.css](https://daneden.github.io/animate.css/)
+* [CSS3 UI 库](http://css3lib.alloyteam.com/)
+* [bouncejs 触摸库](http://bouncejs.com/)
+* [css3 按钮动画](http://fian.my.id/Waves/)
 * [CSS Inspiration -- CSS灵感](https://chokcoco.github.io/CSS-Inspiration/#/)
 * [12个令人惊叹的CSS实验项目](https://segmentfault.com/a/1190000018036227)
 * [【译】22个必备的CSS小技巧](https://juejin.im/post/5c1101875188257afc713809)
