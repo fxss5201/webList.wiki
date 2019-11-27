@@ -1,0 +1,2 @@
+* [看完这篇还不了解 Nginx，那我就哭了！](https://mp.weixin.qq.com/s/fzTU-VvOuwBYARW17SLLwg)
+* [Nginx 配置文件 nginx.conf 详解](https://mp.weixin.qq.com/s?__biz=MzAxODI5ODMwOA==&mid=2666540998&idx=1&sn=e7509703190203f57ba7546764a571f1&chksm=80dceb6db7ab627b107701903c63e635a49746e0ca598fc919f443bd992575837cf7b54e8cdf&scene=21#wechat_redirect)
