@@ -9,6 +9,8 @@
    * [JavaScript字符串转数字的5种方法及其陷阱](https://blog.fundebug.com/2018/07/07/string-to-number/)
    * [JavaScript 浮点数运算的精度问题](http://www.css88.com/archives/7340)
    * [JavaScript 格式化数字、金额、千分位、保留几位小数、舍入舍去…](http://www.css88.com/archives/7324)
+   * [Numeral.js 格式化和操作数字插件](http://numeraljs.com/)
+   * [高精度数学计算插件 number-precision](https://github.com/nefe/number-precision)
 * 触摸事件
    * [触摸事件例子](https://developer.mozilla.org/zh-CN/docs/Web/API/Touch_events)
    * [触摸事件例子效果](https://developer.mozilla.org/samples/domref/touchevents.html)
@@ -47,7 +49,6 @@
 * date
    * [js时间处理](http://www.fxss5201.cn/2018/05/13/%E6%97%B6%E9%97%B4%E5%A4%84%E7%90%86%E6%8F%92%E4%BB%B6momentjs/) 
 * canvas 
-   * [canvas实现将方形图片更改为圆形](http://www.fxss5201.cn/2018/03/25/canvas%E5%AE%9E%E7%8E%B0%E5%B0%86%E6%96%B9%E5%BD%A2%E5%9B%BE%E7%89%87%E6%9B%B4%E6%94%B9%E4%B8%BA%E5%9C%86%E5%BD%A2/)
    * [canvasMDN教程](https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial)
    * [canvas速查表](http://canvas.migong.org/html5-canvas)
    * [canvas转为图片的时候toDataURL的跨域问题](https://www.cnblogs.com/tianma3798/p/5920106.html)
